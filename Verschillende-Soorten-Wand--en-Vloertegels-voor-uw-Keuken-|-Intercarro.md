@@ -1,0 +1,1 @@
+Met Intercarro kunt u de beste [**Wand- en Vloertegels**](https://www.intercarro.be/design-tegels/interior-design/keukentegels/) voor uw keuken kiezen die duurzaam en gemakkelijk te onderhouden zijn en verkrijgbaar in verschillende kleuren, vormen en maten.
